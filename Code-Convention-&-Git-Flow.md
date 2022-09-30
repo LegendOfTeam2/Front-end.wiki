@@ -1,6 +1,12 @@
 # Code Convention
 ### 폴더 구조
-- page : Route page 컴포넌트만 작성
+- +---assets 
+- |---+---images
+- |---+---styles
+- |-------|────├─components
+- |         |         |     +---modal             
+- |         |     +---elements
+- |         |     +---pages
 - components
   - 각 기능별 컴포넌트 폴더 생성
   - 폴더 내부에는 스타일 컴포넌트 모아놓는 파일 1개와 기타 컴포넌트들
@@ -64,4 +70,4 @@ const Component = styled.div`
 - 하루 시작 시 오늘 본인이 작성할 file명 공유
 - 코딩 중 추가로 건드리게 되는 공용 file 있을 시 [ 시작 / 완료 ] 시점 공유
 - 추가 라이브러리 설치 시 공유
-- yarn 사용
+- yarn 사용> > 1. * 
