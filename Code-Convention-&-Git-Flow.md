@@ -1,30 +1,23 @@
 # Code Convention
 ### 폴더 구조
-- +---assets 
-- |---+---images
-- |---+---styles
-- |-------|────├─components
-- |         |         |     +---modal             
-- |         |     +---elements
-- |         |     +---pages
-- components
-  - 각 기능별 컴포넌트 폴더 생성
-  - 폴더 내부에는 스타일 컴포넌트 모아놓는 파일 1개와 기타 컴포넌트들
-- shared : Cookie, kakao url
-- api : core, apis
-- hooks : 커스텀 훅들
-- elem : 가장 작은 단위의 컴포넌트 (button, input 등)
-- image : 이미지 파일
-- redux : config module folder
-- public : Images
+![image](https://user-images.githubusercontent.com/44804024/193393462-1aa58507-69a0-457e-b6a0-531344a8879f.png)
 
-### Components
-- Components 폴더 구조
- : [ Components ] > [ "기능명"Components ] > UserStyled.tsx - "컴포넌트명".tsx
-- import 순서 : 패키지 > 인터페이스 > 모듈 > hooks > 컴포넌트 > CSS
-- components 내부 로직파트 코드 작성 순서 : useState > useRef > dispatch > navigate > useSelector > 추가설정
+- assets/images: 사이트 내에서 사용되는 정적 이미지 파일을 모아놓은 폴더입니다.
+- assets/styled: 사이트 내에서 사용되는 정적 스타일 파일을 모아놓은 폴더입니다.
+- components: 각 기능별 컴포넌트들을 모아놓은 폴더입니다.
+- elements : 자주 사용되는 작은 단위의 element를 재사용하기 쉽게 component화 시킨 파일들이 있는 폴더입니다.
+- pages: 리액트 앱 내에서 사용되는 페이지들을 모아놓은 폴더입니다.
+- shared : 페이지내에서 공통적으로 사용되는 router, themeProvider, toast를 모아놓은 폴더입니다.
+- utils : 페이지내에서 재사용되는 기능들을 함수화 시켜 놓은 파일들이 있는 폴더입니다.
+- utils/apis : REST API 명세서에 따라 기능별로 axios 호출 코드를 모아놓은 파일들이 존재하는 폴더입니다.
+- utils/apis/api: basic / auth / form-data 별로 생성한 axios 파일들이 모여있는 폴더입니다.
+- zustand: 전역 상태 관리 및 비동기 통신을 기능 별로 분리해놓은 파일들이 존재하는 폴더입니다.
 
-### CSS rule
+### import 순서
+- import 순서 : react > zustand > packages > utils > pages > components > elements > assets
+- components 내부 로직파트 코드 작성 순서 : zustand > react(useState, useRef...) > 패키지 및 데이터 처리 관련 코드 > useEffect
+
+### CSS 작성 규칙
 - 색상은 globalStyle에 정해진 생상만 사용
 ```css
 :root {
