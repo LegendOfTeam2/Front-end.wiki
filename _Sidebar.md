@@ -1,1 +1,0 @@
-[Home](https://github.com/LegendOfTeam2/Front-end/wiki)
