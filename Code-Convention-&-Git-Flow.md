@@ -43,7 +43,7 @@
 (Docs) => 문서 수정
 (Chore) => 그 외 작은것들
 
-작성 예시
+[작성 예시]
 > git commit -m "FEAT) refresh token 갱신 기능 추가
 
 api.js 파일 interceptor.response 추가하여 token 갱신 가능
