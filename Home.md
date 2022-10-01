@@ -13,7 +13,7 @@
 
 
 ### 📚 &nbsp;Code Convention & Git Flow
-[📌 코드 컨벤션 & 깃 플로우 바로가기](https://www.notion.so/Commit-convention-4c2c4280e24f456f8bca5377312b9f2a)
+[📌 코드 컨벤션 & 깃 플로우 바로가기](https://github.com/LegendOfTeam2/Front-end/wiki/Code-Convention-&-Git-Flow)
   
 
 ### 🏹 &nbsp;트러블슈팅  
