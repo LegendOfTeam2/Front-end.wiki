@@ -21,4 +21,4 @@
 [✅ 반복적인 코드 최소화](https://github.com/kordobby/drunken_wizard--frontend/wiki/Code-Spitting%EC%9D%84-%ED%86%B5%ED%95%9C-%EC%84%B1%EB%8A%A5-%EC%B5%9C%EC%A0%81%ED%99%94) <br/>
 [✅ 페이지 이동 시 플레이어 바 상태 유지](https://github.com/LegendOfTeam2/Front-end/wiki/%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%9D%B4%EB%8F%99-%EC%8B%9C-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4-%EB%B0%94-%EC%83%81%ED%83%9C-%EC%9C%A0%EC%A7%80) <br/>
 [✅  플레이어 바에서 마이페이지 이동 시 모달창 내려가지 않는 이슈](https://github.com/kordobby/drunken_wizard--frontend/wiki/Stomp-%EC%B1%84%ED%8C%85-%EA%B5%AC%ED%98%84%EC%97%90%EC%84%9C-%EB%B9%A0%EB%A5%B8-%EC%86%8D%EB%8F%84%EB%A1%9C-%EA%B8%80%EC%9E%90%EB%A5%BC-%EC%9E%85%EB%A0%A5-%ED%96%88%EC%9D%84-%EC%8B%9C-%EA%B3%BC%EB%8B%A4-%EC%9A%94%EC%B2%AD%EC%9D%B4-%EA%B0%80%EB%8A%94-%EB%AC%B8%EC%A0%9C%EA%B0%80-%EB%B0%9C%EC%83%9D!) <br/>
-[✅ useCallback, React.memo](https://github.com/kordobby/drunken_wizard--frontend/wiki/Game-Data-%EA%B4%80%EB%A6%AC) <br/>
+[✅ 유저 피드백과 UX / UI 개선](https://github.com/kordobby/drunken_wizard--frontend/wiki/Game-Data-%EA%B4%80%EB%A6%AC) <br/>
