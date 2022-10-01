@@ -8,3 +8,45 @@
 ### 해결 방안
 - 검색을 통해서 onKeyPress를 통한 해결 방안이 보편적인 것으로 확인되었지만, 현재는 deprecated되어 다른 방법을 찾기로 했습니다.
 - 'Enter' 입력 시 전체 단어와 마지막 음절 입력이 거의 동시에 순차적으로 일어난다고 생각해 debounce를 적용하여 지정한 시간내의 마지막 이벤트만 처리하는 것으로 코드를 개선해 보았습니다.
+- 처음 debounce를 적용했을 때는 시간값을 1000ms로 했으나, 'Enter' 키입력 후 하단 tag박스에 렌더링 되는 시간이 많이 길었습니다. 위 이슈가 거의 동시에 발생한다는 가정 후 10ms로 설정하였고, 해시태그 키 입력에는 거의 딜레이가 없어 졌으며, MacOS에서도 한글 입력시 정상적으로 동작되는 것 확인하였습니다.
+
+```javascript
+const addTag = useCallback(
+    debounce((event) => {
+      if (event.key === 'Enter') {
+        event.preventDefault();
+        if (event.target.value.length > 0) {
+          if (
+            values.tags.findIndex((tag) => tag === event.target.value) === -1
+          ) {
+            const newTag = event.target.value;
+            setValues((prev) => {
+              return { ...prev, tags: [...prev.tags, newTag] };
+            });
+            event.target.value = '';
+          } else {
+            warning(`중복되는 태그입니다.`);
+          }
+        }
+      }
+
+      if (event.key === 'Tab') {
+        event.preventDefault();
+        if (event.target.value.length > 0) {
+          if (
+            values.tags.findIndex((tag) => tag === event.target.value) === -1
+          ) {
+            const newTag = event.target.value;
+            setValues((prev) => {
+              return { ...prev, tags: [...prev.tags, newTag] };
+            });
+            event.target.value = '';
+          } else {
+            warning(`중복되는 태그입니다.`);
+          }
+        }
+      }
+    }, 10),
+    [values.tags]
+  );
+```
