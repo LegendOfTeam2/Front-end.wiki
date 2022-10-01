@@ -1,27 +1,29 @@
- 📄 유저 피드백 – 유저 테스트 진행 결과 📄
+  📄 유저 피드백 – 유저 테스트 진행 결과 📄
 
-![image](https://user-images.githubusercontent.com/105061868/183279770-36f72261-92aa-4f48-883c-cb4dc8f88cae.png)
+1 차 피드백 유저 12개 
 
 ## 📑 1차 피드백 결과
-![image](https://user-images.githubusercontent.com/105061868/183280785-d136dae1-ba1a-4400-801f-aa108b90eaaf.png)
+<img width="205" alt="스크린샷 2022-10-01 오후 3 42 56" src="https://user-images.githubusercontent.com/108949232/193396504-d666ee77-706e-4afe-b4e4-b7baadb8f600.png">
+
 ---
 
-### 🔄 개선 사항 - 인게임 화면구성 UI 변경
-![image](https://user-images.githubusercontent.com/105061868/183280789-d42bb20f-74d3-432c-9d78-e97c8cbca4fd.png)
+### 🔄 개선 사항 - 
 
-&nbsp;
-&nbsp;
-&nbsp;
+<img width="1015" alt="스크린샷 2022-10-01 오후 3 49 00" src="https://user-images.githubusercontent.com/108949232/193396735-8dd0fe16-acc9-4ac8-a60b-aae245f76143.png">
 
-![image](https://user-images.githubusercontent.com/105061868/183280611-5c614a80-a151-4629-9c9c-6e5e375e57f4.png)
+***
 
-&nbsp; ↓↓↓↓↓
+<img width="1065" alt="스크린샷 2022-10-01 오후 4 00 08" src="https://user-images.githubusercontent.com/108949232/193397275-64072e7e-b718-4cad-995d-fc5e501cc30e.png">
 
-![image](https://user-images.githubusercontent.com/105061868/183280669-e8f7617e-3956-46fc-9530-fb3ecc747012.png)
 
-&nbsp;
-&nbsp;
-&nbsp;
+- 증상
+ 게시글을 수정 했지만 인식이 안되고  x 버튼을 눌러도 나가지지 않습니다(화면이 멈추는 현상) 
+
+- 원인
+ form에 submit이 중첩이 중첩이 되서 같이 인식하여 오류가 발생했습니다.
+
+- 해결방안
+ type을 button
 
 ## 📑 2차 피드백 결과
 ![image](https://user-images.githubusercontent.com/105061868/183280823-15b60f5f-3b4a-4be6-a1e9-7df5b2624333.png)
