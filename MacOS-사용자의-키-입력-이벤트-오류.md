@@ -46,7 +46,7 @@ const addTag = useCallback(
           }
         }
       }
-    }, 10),
+    }, 10), // 0.01s로 설정
     [values.tags]
   );
 ```
