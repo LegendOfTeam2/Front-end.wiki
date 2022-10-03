@@ -17,8 +17,8 @@
   
 
 ### 🏹 &nbsp;트러블슈팅  
-[✅  로딩 속도 개선](https://github.com/LegendOfTeam2/Front-end/wiki/%EC%B4%88%EA%B8%B0-%EB%A1%9C%EB%94%A9-%EC%86%8D%EB%8F%84-%EA%B0%9C%EC%84%A0) <br/>
-[✅ MacOS 사용자의 해시태그 입력 오류](https://github.com/LegendOfTeam2/Front-end/wiki/MacOS-%EC%82%AC%EC%9A%A9%EC%9E%90%EC%9D%98-%ED%95%B4%EC%8B%9C%ED%83%9C%EA%B7%B8-%EC%9E%85%EB%A0%A5-%EC%98%A4%EB%A5%98) <br/>
+[✅ 초기 로딩 속도 개선](https://github.com/LegendOfTeam2/Front-end/wiki/%EC%B4%88%EA%B8%B0-%EB%A1%9C%EB%94%A9-%EC%86%8D%EB%8F%84-%EA%B0%9C%EC%84%A0) <br/>
+[✅ MacOS 사용자의 키 입력 이벤트 오류](https://github.com/LegendOfTeam2/Front-end/wiki/MacOS-%EC%82%AC%EC%9A%A9%EC%9E%90%EC%9D%98-%ED%95%B4%EC%8B%9C%ED%83%9C%EA%B7%B8-%EC%9E%85%EB%A0%A5-%EC%98%A4%EB%A5%98) <br/>
 [✅ 페이지 이동 시 플레이어 바 상태 유지](https://github.com/LegendOfTeam2/Front-end/wiki/%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%9D%B4%EB%8F%99-%EC%8B%9C-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4-%EB%B0%94-%EC%83%81%ED%83%9C-%EC%9C%A0%EC%A7%80) <br/>
 [✅  플레이어 바에서 마이페이지 이동 시 모달창 내려가지 않는 이슈](https://github.com/LegendOfTeam2/Front-end/wiki/%ED%94%8C%EB%A0%88%EC%9D%B4%EC%96%B4-%EB%B0%94%EC%97%90%EC%84%9C-%EB%A7%88%EC%9D%B4%ED%8E%98%EC%9D%B4%EC%A7%80-%EC%9D%B4%EB%8F%99-%EC%8B%9C-%EB%AA%A8%EB%8B%AC%EC%B0%BD-%EB%82%B4%EB%A0%A4%EA%B0%80%EC%A7%80-%EC%95%8A%EB%8A%94-%EC%9D%B4%EC%8A%88) <br/>
 [✅ 유저 피드백과 UX / UI 개선](https://github.com/LegendOfTeam2/Front-end/wiki/%EC%9C%A0%EC%A0%80-%ED%94%BC%EB%93%9C%EB%B0%B1%EA%B3%BC-UI---UX-%EA%B0%9C%EC%84%A0) <br/>
