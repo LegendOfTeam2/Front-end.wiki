@@ -13,7 +13,7 @@
 - 랜덤 플레이가 됐지만 실행 시키면 재생이 안되고 멈춰버리는 이슈가 발생했습니다.
 - Audio 객체를 검색하여 audio 상태가 재생할수 있는 상태가 되면 실행 시켜주는 autoplay 있어서 랜덤 곡이 재생 될때 currentTime을 0으로 만들어 주어 재생 시킬수있는 상태로 만들어 autoplay를 실행시켜 주었습니다.
 
-## 랜덤 함수
+#### 랜덤 함수
 ```javascript
 const randomHandle = () => {
     const random = Math.floor(Math.random() * playList.length);
@@ -51,7 +51,7 @@ const randomHandle = () => {
     }
   };
 ```
-## 함수 쓰이는 곳
+#### 함수 쓰이는 곳
 
 ```javascript
 useEffect(() => {
