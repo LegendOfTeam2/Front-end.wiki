@@ -3,9 +3,9 @@
 ## 📑 유저 피드백
 <img width="205" alt="스크린샷 2022-10-01 오후 3 42 56" src="https://user-images.githubusercontent.com/108949232/193396504-d666ee77-706e-4afe-b4e4-b7baadb8f600.png">
 
----
-
-### 🔄 개선 사항
+<details>
+<summary><h3>🔄 개선 사항</h3></summary>
+<div markdown="1">       
 
 <img width="1015" alt="스크린샷 2022-10-01 오후 3 49 00" src="https://user-images.githubusercontent.com/108949232/193396735-8dd0fe16-acc9-4ac8-a60b-aae245f76143.png">
 
@@ -23,25 +23,34 @@
 ## 해결 방안
 - type을 submit에서 button으로 교체하여 submit이 중첩되는 걸 modifyPostHandle라는 함수를 만들어, 따로 관리하여 중첩되는 걸 막았습니다.
 
+</div>
+</details>
+
+
 ## 📑 유저 피드백
 <img width="568" alt="스크린샷 2022-10-01 오후 4 11 32" src="https://user-images.githubusercontent.com/108949232/193397689-affdc626-195a-46ae-913d-221ca8550e2e.png">
 
----
-&nbsp;
-### 🔄 개선 사항 
+<details>
+<summary><h3>🔄 개선 사항</h3></summary>
+<div markdown="1">       
+
 <img width="289" alt="스크린샷 2022-10-01 오후 4 14 37" src="https://user-images.githubusercontent.com/108949232/193397814-fc75edee-2da6-416c-b212-e74060457a71.png">
 
 ## 해결 방안 
 
 - img Div 안에 버튼에 위치와 크기를 개선하여 누르면 main page로 넘어갈 수 있게 했습니다.
 
+</div>
+</details>
+
+
 ## 📑 유저 피드백
 
 <img width="527" alt="스크린샷 2022-10-01 오후 5 43 55" src="https://user-images.githubusercontent.com/108949232/193401153-ba87d744-8f88-4fed-8673-45e337c96275.png">
 
----
-
-### 🔄 개선 사항 
+<details>
+<summary><h3>🔄 개선 사항</h3></summary>
+<div markdown="1">       
 
 <img width="154" alt="스크린샷 2022-10-01 오후 5 45 45" src="https://user-images.githubusercontent.com/108949232/193401243-6361b68d-7813-48b6-bc14-fac6ebaa655f.png">
 
@@ -57,13 +66,18 @@
 - 아이콘과 텍스트를 drag and drop이랑 직접 클릭하여 파일 업로드 할 수 있다는 걸 보여주는 방법으로 개선
 - UI를 조금 더 유저 친화적으로 바꿔 주었습니다.
 
-## 📑 피드백 결과
+</div>
+</details>
+
+
+
+## 📑 유저 피드백
 
 <img width="527" alt="스크린샷 2022-10-01 오후 5 43 55" src="https://user-images.githubusercontent.com/108949232/193401153-ba87d744-8f88-4fed-8673-45e337c96275.png">
 
----
-
-### 🔄 개선 사항 
+<details>
+<summary><h3>🔄 개선 사항</h3></summary>
+<div markdown="1">       
 
 <img width="565" alt="스크린샷 2022-10-01 오후 7 18 12" src="https://user-images.githubusercontent.com/108949232/193404795-ad6398f8-1023-46dd-a243-7824c84035df.png">
 
@@ -83,4 +97,9 @@
 <img width="542" alt="스크린샷 2022-10-01 오후 7 32 27" src="https://user-images.githubusercontent.com/108949232/193405506-9de28d79-4572-4688-8e89-85918264b0a3.png">
 
 - viewStateChange(false), setPlaying(false) ,audioRef.current.pause() 해주어 viewState를 내려주고 내려진 상태에서 노래 재생이 안 되게 play 상태를 false 시켜주고 노래를 pause 상태로 변경시켰습니다.
+
+
+</div>
+</details>
+
 
