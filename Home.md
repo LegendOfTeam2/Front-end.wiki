@@ -2,7 +2,7 @@
 
 <img height="400" src="https://user-images.githubusercontent.com/108949232/190432270-6ae11497-694c-4648-9ece-4eaa8fa7aa05.jpeg" alt="메인로고" width=1200 height=1200 ></img>
 
-## [👨🏻‍🎤 RhythMe 바로가기](주소)
+## [👨🏻‍🎤 RhythMe 바로가기](https://rhythme.shop/)
 
 ### 👪 &nbsp; 팀원
 
