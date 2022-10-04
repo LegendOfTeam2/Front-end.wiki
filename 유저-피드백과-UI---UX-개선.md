@@ -73,13 +73,13 @@
 
 ## 📑 유저 피드백
 
-<img width="527" alt="스크린샷 2022-10-01 오후 5 43 55" src="https://user-images.githubusercontent.com/108949232/193401153-ba87d744-8f88-4fed-8673-45e337c96275.png">
+<img width="565" alt="스크린샷 2022-10-01 오후 7 18 12" src="https://user-images.githubusercontent.com/108949232/193404795-ad6398f8-1023-46dd-a243-7824c84035df.png">
 
 <details>
 <summary><h3>🔄 개선 사항</h3></summary>
 <div markdown="1">       
 
-<img width="565" alt="스크린샷 2022-10-01 오후 7 18 12" src="https://user-images.githubusercontent.com/108949232/193404795-ad6398f8-1023-46dd-a243-7824c84035df.png">
+
 
 ## 증상
 <img width="1024" alt="스크린샷 2022-10-01 오후 7 22 36" src="https://user-images.githubusercontent.com/108949232/193404842-2a295ed5-7696-4dc8-aed1-bf11ffbca6b0.png">
