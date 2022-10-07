@@ -8,8 +8,8 @@
 
 |   이름    |         깃허브 주소         |                            역할 분담                            |
 | :-------: | :-------------------------: | :-------------------------------------------------------------: |
-| 👨🏼‍🦰 성필상 | https://github.com/lucy-pill |                              채팅                              |
-| 👩‍🎤 서동욱 | https://github.com/SeoNaRu   |                         사운드 플레이바                         |
+| 👨🏼‍🦰 성필상 | https://github.com/lucy-pill |                              레이아웃 작성, 채팅, 트러블 슈팅                              |
+| 👩‍🎤 서동욱 | https://github.com/SeoNaRu   |                         레이아웃 작성, 사운드 플레이바, 상세 페이지                         |
 
 
 ### 📚 &nbsp;Code Convention & Git Flow
